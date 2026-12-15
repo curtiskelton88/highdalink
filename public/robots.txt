@@ -1,0 +1,39 @@
+# Highdalink crawler rules
+# Public marketing pages are open to search engines and AI assistants.
+# Signed-in workspaces (client, writer, admin) are private and have no public content.
+
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /writer
+Disallow: /account
+Disallow: /auth/
+
+# AI search and answer engines: explicitly welcome
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: Meta-ExternalAgent
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+Allow: /llms.txt
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /writer
+Disallow: /account
+Disallow: /auth/
+
+Sitemap: https://highdalink.onhercules.app/sitemap.xml
