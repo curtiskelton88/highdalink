@@ -1,4 +1,4 @@
-﻿import { ClerkProvider } from "@clerk/clerk-react";
+import { ClerkProvider } from "@clerk/react";
 
 const publishableKey = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
 
@@ -10,8 +10,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   return (
     <ClerkProvider
       publishableKey={publishableKey ?? ""}
-      afterSignInUrl="/auth/callback"
-      afterSignUpUrl="/auth/callback"
+      signInFallbackRedirectUrl="/auth/callback"
+      signUpFallbackRedirectUrl="/auth/callback"
     >
       {children}
     </ClerkProvider>

@@ -1,5 +1,5 @@
-﻿import { useCallback, useState } from "react";
-import { useClerk, useUser as useClerkUser } from "@clerk/clerk-react";
+import { useCallback, useState } from "react";
+import { useClerk, useUser as useClerkUser } from "@clerk/react";
 import { useConvexAuth } from "convex/react";
 
 export function useUser() {

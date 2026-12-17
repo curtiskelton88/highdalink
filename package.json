@@ -13,7 +13,7 @@
     "prettier-check": "prettier --check ."
   },
   "dependencies": {
-    "@clerk/clerk-react": "^5.61.12",
+    "@clerk/react": "^6.22.2",
     "@hookform/resolvers": "^5.9.2",
     "@paypal/react-paypal-js": "^10.6.2",
     "@tanstack/react-query": "^5.108.7",
