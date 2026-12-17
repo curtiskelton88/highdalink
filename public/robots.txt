@@ -36,4 +36,4 @@ Disallow: /writer
 Disallow: /account
 Disallow: /auth/
 
-Sitemap: https://highdalink.onhercules.app/sitemap.xml
+Sitemap: https://highdalink.com/sitemap.xml

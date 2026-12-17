@@ -1,15 +1,15 @@
 # Highdalink
 
-> Highdalink is a white-hat editorial link building service. A vetted native US or UK writer researches, writes and publishes a genuine editorial article on a publication with a Domain Rating (DR, Ahrefs) or Domain Authority (DA, Moz) of 90 or higher, containing a permanent do-follow backlink to the client's site. Every article is written by a human, never AI. Packages start at $499.
+> Highdalink is a white-hat editorial link building service. A vetted native US or UK writer researches, writes, and publishes a genuine editorial article on a publication with a Domain Rating (DR, Ahrefs) or Domain Authority (DA, Moz) of 90 or higher, containing a permanent do-follow backlink to the client's site. Every article is written by a human, never AI. Packages start at $499.
 
-Highdalink is built for SaaS founders, startups, SEO agencies and consultants, ecommerce brands and content-driven companies that want a small number of very high-authority editorial links instead of bulk, low-tier placements. Clients submit one brief, track every stage of the work in a campaign dashboard, and receive the live URL plus an authority metrics report when the article is published.
+Highdalink is built for SaaS founders, startups, SEO agencies and consultants, ecommerce brands, and content-driven companies that want a small number of very high-authority editorial links instead of bulk, low-tier placements. Clients submit one brief, track every stage of the work in a campaign dashboard, and receive the live URL plus an authority metrics report when the article is published.
 
 ## How it works
 
-1. Submit a link building brief: product, target pages, preferred anchor text, tone and audience (about five minutes).
+1. Submit a link building brief: product, target pages, preferred anchor text, tone, and audience (about five minutes).
 2. A vetted native US or UK writer with real subject-matter experience is matched to the client's niche and confirms the DR90+ or DA90+ target publication.
 3. The writer researches and drafts an original 800 to 1,200+ word editorial article, which goes through editorial review, with the backlink placed naturally in context.
-4. The article goes live and the client receives the live URL, authority metrics and a placement report in their dashboard.
+4. The article goes live and the client receives the live URL, authority metrics, and a placement report in their dashboard.
 
 Order stages shown in the dashboard: Submitted, Writer assigned, Researching, Drafting, Published.
 
@@ -25,37 +25,39 @@ No retainers to unlock, no hidden placement fees, and no recurring fee to keep a
 
 - Only publications with a DR or DA of 90 or higher.
 - Permanent, do-follow links inside real, original editorial content, not rented sidebars or expiring link lists.
-- 100% human-written content by native US and UK writers. No AI generation, spun content or paraphrasing tools.
-- No private blog networks (PBNs), link farms, comment spam or sponsored posts.
+- 100% human-written content by native US and UK writers. No AI generation, spun content, or paraphrasing tools.
+- No private blog networks (PBNs), link farms, comment spam, or sponsored posts.
 
 ## FAQ
 
 - Delivery time: most Starter placements go live within 10 to 21 business days.
 - Anchor text and target pages: chosen by the client in the brief; editors may suggest small adjustments so the link reads naturally.
 - Choosing the publication: clients share preferences and sites to avoid; the writer confirms the specific DR90+/DA90+ target before drafting.
-- Niches: most business, technology, finance, health, ecommerce and lifestyle niches. Gambling, adult and other categories that top-tier publications will not run are declined.
+- Niches: most business, technology, finance, health, ecommerce, and lifestyle niches. Gambling, adult, and other categories that top-tier publications will not run are declined.
 - Difference from guest or sponsored posts: sponsored posts are often marked nofollow or disclosed; Highdalink placements are accepted on editorial merit and are permanent and do-follow.
 
 ## Pages
 
-- [Home](https://highdalink.onhercules.app/): service overview, how it works, standards, pricing and FAQ
-- [How it works](https://highdalink.onhercules.app/#how-it-works)
-- [Placement network](https://highdalink.onhercules.app/#placements)
-- [Standards](https://highdalink.onhercules.app/#standards)
-- [Pricing](https://highdalink.onhercules.app/#pricing)
-- [FAQ](https://highdalink.onhercules.app/#faq)
-- [Why Choose Us](https://highdalink.onhercules.app/why-choose-us): why Highdalink is a top 1% DR90+ provider, comparison with Respona, uSERP.io and LinkBuilder.io, ethical approach, guarantee (authority, permanent link, human-written; no traffic or ranking guarantees) and how to claim it
-- [Client dashboard](https://highdalink.onhercules.app/dashboard): sign-in required; place orders and track campaigns
-- [Penalty Shield Privacy](https://highdalink.onhercules.app/penalty-shield-privacy): privacy policy for the Penalty Shield browser extension by HighDALink
+- [Home](https://highdalink.com/): service overview, how it works, standards, pricing, and FAQ
+- [How it works](https://highdalink.com/#how-it-works): 4-step editorial placement workflow
+- [Placement network](https://highdalink.com/#placements): DR90+ and DA90+ publication overview
+- [Standards](https://highdalink.com/#standards): white-hat, human-written editorial criteria
+- [Pricing](https://highdalink.com/#pricing): Starter, Growth, and Authority packages
+- [FAQ](https://highdalink.com/#faq): delivery timelines, anchor text, niches, and policies
+- [Why Choose Us](https://highdalink.com/why-choose-us): comparison with Respona, uSERP.io, and LinkBuilder.io, ethical approach, and guarantee
 
 ## Blog
 
-- [Blog](https://highdalink.onhercules.app/blog): SEO and link building guides
-- [Complete Backlink Audit Guide: How to Protect Your SEO Investment from Toxic Links](https://highdalink.onhercules.app/blog/backlink-audit-guide)
-- [Google Disavow Tool: Complete Guide to Removing Toxic Backlinks](https://highdalink.onhercules.app/blog/google-disavow-tool-guide)
-- [Advanced Link Building Strategies for Enterprise SEO Success](https://highdalink.onhercules.app/blog/enterprise-link-building-strategies)
-- [What is SERP? Complete Guide to Search Engine Results Pages](https://highdalink.onhercules.app/blog/what-is-serp)
+- [Blog](https://highdalink.com/blog): SEO and link building guides
+- [Complete Backlink Audit Guide: How to Protect Your SEO Investment from Toxic Links](https://highdalink.com/blog/backlink-audit-guide)
+- [Google Disavow Tool: Complete Guide to Removing Toxic Backlinks](https://highdalink.com/blog/google-disavow-tool-guide)
+- [Advanced Link Building Strategies for Enterprise SEO Success](https://highdalink.com/blog/enterprise-link-building-strategies)
+- [What is SERP? Complete Guide to Search Engine Results Pages](https://highdalink.com/blog/what-is-serp)
 
 ## Contact
 
 - Email: info@highdalink.com
+
+## Optional
+
+- [Penalty Shield Privacy](https://highdalink.com/penalty-shield-privacy): privacy policy for the Penalty Shield browser extension by Highdalink
