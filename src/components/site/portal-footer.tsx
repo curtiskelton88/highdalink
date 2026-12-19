@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import Logo from "./logo.tsx";
 import type { PortalNavItem } from "@/lib/portal-nav.ts";
 
@@ -24,7 +24,7 @@ export default function PortalFooter({ navItems }: PortalFooterProps) {
     <footer className="border-t border-border/60 bg-sidebar text-sidebar-foreground">
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 md:grid-cols-4">
         <div className="md:col-span-1">
-          <Logo className="text-sidebar-foreground" />
+          <Logo variant="footer" className="text-sidebar-foreground" />
           <p className="max-w-xs pt-4 text-sm text-sidebar-foreground/70">
             DR90+ editorial backlinks from real publications. White hat only.
           </p>
@@ -88,3 +88,4 @@ export default function PortalFooter({ navItems }: PortalFooterProps) {
     </footer>
   );
 }
+

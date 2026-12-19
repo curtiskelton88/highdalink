@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import Logo from "./logo.tsx";
 
 // Homepage anchors use "/#..." so they work from every page, not just the homepage
@@ -33,7 +33,7 @@ export default function SiteFooter() {
     <footer className="border-t border-border/60 bg-sidebar text-sidebar-foreground">
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-5">
         <div className="sm:col-span-2">
-          <Logo asLink={false} className="text-sidebar-foreground" />
+          <Logo asLink={false} variant="footer" className="text-sidebar-foreground" />
           <p className="max-w-sm pt-4 text-sm text-sidebar-foreground/70">
             Premium DR90+ DA90+ editorial backlinks and high-authority link building services. We
             help businesses dominate search rankings with white-hat SEO strategies, quality content
@@ -71,3 +71,4 @@ export default function SiteFooter() {
     </footer>
   );
 }
+

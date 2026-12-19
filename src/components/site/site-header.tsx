@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Authenticated, AuthLoading, Unauthenticated } from "convex/react";
@@ -23,7 +23,7 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5">
-        <Logo />
+        <Logo variant="header" />
 
         <nav className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((link) => (
@@ -100,3 +100,4 @@ export default function SiteHeader() {
     </header>
   );
 }
+

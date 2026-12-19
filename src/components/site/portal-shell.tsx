@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+﻿import type { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Authenticated, AuthLoading, Unauthenticated } from "convex/react";
 import { LockKeyhole } from "lucide-react";
@@ -44,7 +44,7 @@ export default function PortalShell({
         <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-5">
           <div className="flex min-w-0 items-center gap-6">
             <div className="flex items-center gap-3">
-              <Logo />
+              <Logo variant="portal" />
               <span
                 className={cn(
                   "hidden rounded-md px-2 py-0.5 font-mono text-xs font-semibold sm:block",
@@ -131,3 +131,4 @@ export default function PortalShell({
     </div>
   );
 }
+
