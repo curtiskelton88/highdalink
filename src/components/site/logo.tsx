@@ -11,9 +11,9 @@ type LogoProps = {
 };
 
 const variantClasses: Record<LogoVariant, string> = {
-  header: "h-10 sm:h-11 w-auto max-w-[200px] dark:brightness-110 dark:contrast-105",
-  footer: "h-11 w-auto max-w-[220px] rounded-md bg-white/95 px-2.5 py-1.5 shadow-sm",
-  portal: "h-9 w-auto max-w-[180px] dark:brightness-110",
+  header: "h-9 sm:h-10 w-auto max-w-[260px] dark:brightness-110 dark:contrast-105",
+  footer: "h-10 w-auto max-w-[280px] rounded-md bg-white px-3 py-1.5 shadow-sm",
+  portal: "h-8 sm:h-9 w-auto max-w-[220px] dark:brightness-110",
 };
 
 export default function Logo({
