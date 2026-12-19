@@ -163,4 +163,71 @@
             {
               "@type": "Question",
               "name": "How is this different from a guest post or sponsored post?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Sponsored posts are
+              "acceptedAnswer": { "@type": "Answer", "text": "Sponsored posts are paid placements that publications often tag as nofollow or add a disclosure. Guest posts vary widely in quality and publication authority. Our editorial placements are pitched and accepted on their editorial merit — the writer earns the placement. The result is a permanent, do-follow contextual backlink from a DR90+/DA90+ publication with real organic traffic." }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a placement take?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Most starter placements go live within 10 to 21 business days. Research and editorial review take time, and publications have their own queues. You can track every stage of the process in your campaign dashboard." }
+            },
+            {
+              "@type": "Question",
+              "name": "Are these backlinks really permanent?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. The link sits inside genuine editorial content rather than a paid sidebar or link list, so there is nothing to expire or be removed. We never remove links and never charge a recurring fee to keep a placement live." }
+            },
+            {
+              "@type": "Question",
+              "name": "Is any of the writing done by AI?",
+              "acceptedAnswer": { "@type": "Answer", "text": "No. Every article is researched and written by a human writer based in the US or UK with real editorial experience. We do not use AI generation, content spinning or paraphrasing tools at any stage of the process." }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I choose my anchor text and target landing page?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes. You submit your target URLs and preferred anchor text in the brief. Our editors may suggest small adjustments so the link reads naturally to editors and to Google — protecting the placement and maximising link equity." }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I choose the exact publication?",
+              "acceptedAnswer": { "@type": "Answer", "text": "You can tell us your preferences and any sites to avoid. Because editorial availability rotates, your writer confirms the specific DR90+/DA90+ target before drafting, so you always know where the piece is going." }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work in any niche?",
+              "acceptedAnswer": { "@type": "Answer", "text": "We cover most business, technology, finance, health, ecommerce and lifestyle niches. We decline gambling, adult and other categories that top-tier publications will not run." }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+      crossorigin
+    />
+
+    <!-- Detect dark mode preference and set the class before next-themes loads. This avoids a flash of unstyled content (FOUC) when the page loads. -->
+    <script>
+      try {
+        let theme = localStorage.getItem("theme");
+        if (theme === "system" || !theme) {
+          let prefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          theme = prefersDark ? "dark" : "light";
+        }
+        document.documentElement.classList.add(theme);
+      } catch (e) {}
+    </script>
+
+    <link href="/src/index.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
